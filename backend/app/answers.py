@@ -26,7 +26,8 @@ Keep answers short and direct. Write in plain text without Markdown symbols, usi
 
 class Turn(BaseModel):
     question: str = Field(min_length=1, max_length=2_000)
-    answer: str = Field(min_length=1, max_length=40_000)
+    # Room for the longest answer MAX_TOKENS allows, or a long one would block every later question
+    answer: str = Field(min_length=1, max_length=200_000)
 
 
 def document_block(document: Document) -> dict[str, Any]:

@@ -204,6 +204,13 @@ def test_api_failures_become_clear_messages(api, status, words):
     assert "secret detail" not in event["message"]
 
 
+def test_a_long_answer_does_not_block_the_next_question(api):
+    browser, _ = api
+    upload(browser)
+    longest = "word " * 16_000  # about as much as MAX_TOKENS allows
+    assert ask(browser, history=[{"question": "Tell me everything", "answer": longest}])[-1]["type"] == "done"
+
+
 def test_refusals_and_cut_off_answers(api):
     browser, state = api
     upload(browser)
