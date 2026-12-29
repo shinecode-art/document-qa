@@ -58,3 +58,7 @@ The tests run the real Claude SDK against a simulated API, so they need no key a
 - Set a spending limit in the Claude Console. The hourly limit is per browser session, so clearing cookies resets it. Add a limit per IP address at your host or proxy.
 - Set `COOKIE_SECURE=1` when serving over HTTPS.
 - Run one server process. Documents live in its memory and are lost on restart.
+
+## How it was made
+
+I built this with the help of AI coding assistants.
