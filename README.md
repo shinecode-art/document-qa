@@ -2,6 +2,10 @@
 
 Upload documents, ask questions, and see the exact passage behind every answer.
 
+![An answer with two numbered sources, and the first passage highlighted in the document](screenshot.png)
+
+*The answer in this picture is test text, not a reply from Claude.*
+
 - **Checkable answers.** Each claim has a numbered source. Click it to see the passage highlighted in a text file, or the right page of a PDF.
 - **Honest gaps.** If the documents don't contain the answer, the app is told to say so. Answers with no cited passage are flagged.
 - **Live answers.** Text and sources stream in as they are written.
