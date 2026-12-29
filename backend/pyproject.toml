@@ -1,0 +1,22 @@
+[project]
+name = "document-qa"
+version = "0.1.0"
+description = "Ask questions about your documents and see the exact source of every answer"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.25,<3",
+    "fastapi>=0.168,<1",
+    "pypdf>=7.4,<8",
+    "python-multipart>=0.0.37",
+    "uvicorn>=0.58,<1",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.29", "pytest>=9.2"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
